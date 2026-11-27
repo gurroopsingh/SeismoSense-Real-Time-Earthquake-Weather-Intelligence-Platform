@@ -1,0 +1,60 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment credentials — NEVER commit
+.env
+
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+
+# Log files
+logs/
+*.log
+
+# Delta Lake local tables (for local PySpark testing)
+delta_tables/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Landing zone data files (exclude large raw batches, preserve sample and structure)
+landing_zone/usgs/*.geojson
+landing_zone/weather/*.json
+
+# Keep sample files and directory structure
+!landing_zone/sample_earthquakes.json
+!landing_zone/usgs/.gitkeep
+!landing_zone/weather/.gitkeep
+
+# Test artifacts
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Jupyter checkpoints (not used but just in case)
+.ipynb_checkpoints/
+
+# Pipeline run summaries (optional — can be large)
+# logs/pipeline_run_*.json

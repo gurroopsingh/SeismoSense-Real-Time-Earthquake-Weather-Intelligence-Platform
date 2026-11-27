@@ -1,0 +1,46 @@
+# SeismoSense - Real-Time Earthquake & Weather Intelligence Platform
+# Core dependencies
+
+# HTTP & API
+requests==2.31.0
+urllib3==2.1.0
+
+# Data processing
+pandas==2.1.4
+numpy==1.26.2
+
+# Database (local 3NF schema)
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+
+# Environment & Configuration
+python-dotenv==1.0.0
+
+# Date/time utilities
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Logging
+colorlog==6.8.0
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+responses==0.24.1
+
+# Data validation
+jsonschema==4.20.0
+pydantic==2.5.2
+
+# Retry logic
+tenacity==8.2.3
+
+# PySpark (Databricks compatible)
+pyspark==3.5.0
+
+# Delta Lake (local testing)
+delta-spark==3.0.0
+
+# Utilities
+tqdm==4.66.1
+click==8.1.7
