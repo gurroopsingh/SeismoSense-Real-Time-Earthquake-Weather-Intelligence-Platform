@@ -33,7 +33,7 @@ delta_tables/
 .DS_Store
 Thumbs.db
 
-# Landing zone data files (exclude large raw batches, preserve sample and structure)
+# Landing zone data files — raw API dumps are excluded; only sample and directory placeholders are kept
 landing_zone/usgs/*.geojson
 landing_zone/weather/*.json
 
